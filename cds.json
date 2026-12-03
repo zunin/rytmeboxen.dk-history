@@ -206,15 +206,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Multi Culti Kanti (digipack)",
-		"artist": "Ainu",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32308004",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Greatest Hits, Volume 3 (07863 66410 2)",
 		"artist": "Alabama",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608011",
@@ -414,9 +405,9 @@
 	{
 		"albumTitle": "En Gros (2-CD)",
 		"artist": "Allan Olsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612023",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612024",
 		"price": "20,00 kr.",
-		"quality": "K-3",
+		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -811,9 +802,9 @@
 	{
 		"albumTitle": "Anne Linnet (88697 42064 2)",
 		"artist": "Anne Linnet",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612048",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612049",
 		"price": "15,00 kr.",
-		"quality": "K-2",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -1269,20 +1260,6 @@
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Crackstreet",
-		"artist": "Back To Back",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605033",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "0ab11dfb-bd33-3724-9986-c994bac71247",
-			"albumTitle": "Crackstreet",
-			"artist": "Back to Back",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Gløder Af Håb",
@@ -3192,15 +3169,6 @@
 		}
 	},
 	{
-		"albumTitle": "18 Til I Die",
-		"artist": "Bryan Adams",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12412243",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "So Far So Good",
 		"artist": "Bryan Adams",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12410143",
@@ -4592,15 +4560,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Creedence Clearwater Revival, Volume 2 (04 2792 61)",
-		"artist": "Creedence Clearwater Revival",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612207",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Scandinavian Collection (ccr 24)",
 		"artist": "Creedence Clearwater Revival",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612208",
@@ -5125,9 +5084,9 @@
 	{
 		"albumTitle": "Life In Slow Motion",
 		"artist": "David Gray",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612248",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612249",
 		"price": "15,00 kr.",
-		"quality": "K-2",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {
 			"releaseGroupId": "818ac4b2-5cc1-361c-9600-7844ba0ad6d2",
@@ -5635,20 +5594,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Brothers In Arms",
-		"artist": "Dire Straits",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612284",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b02f651e-32a1-30ae-bc23-070b59170278",
-			"albumTitle": "Brothers in Arms",
-			"artist": "Dire Straits",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Love Over Gold",
 		"artist": "Dire Straits",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610100",
@@ -5686,15 +5631,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406151",
 		"price": "10,00 kr.",
 		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Best Of / Live in Aarhus '96 (2-CD) (5398472)",
-		"artist": "Dizzy Mizz Lizzy",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605159",
-		"price": "25,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -7453,29 +7389,6 @@
 		}
 	},
 	{
-		"albumTitle": "Always On My Mind (5355702)",
-		"artist": "Flemming Bamse Jørgensen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612349",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Be My Guest",
-		"artist": "Flemming Bamse Jørgensen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612350",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "1ae9b0b8-b0e7-306a-ab32-d38cb2d56256",
-			"albumTitle": "Be My Guest",
-			"artist": "Flemming Bamse Jørgensen",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Love Me Tender (c 00242-2)",
 		"artist": "Flemming Bamse Jørgensen",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612351",
@@ -7931,24 +7844,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Gas 5",
-		"artist": "Gasolin",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612371",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Live I Skandinavien",
-		"artist": "Gasolin",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605227",
-		"price": "25,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Rabalderstræde Forever",
 		"artist": "Gasolin",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612372",
@@ -8329,7 +8224,7 @@
 	{
 		"albumTitle": "The Collection (990482)",
 		"artist": "Grethe & Jørgen Ingmann",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612392",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612393",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -8788,9 +8683,9 @@
 	{
 		"albumTitle": "Greatest  And Still Going Strong (74321311802)",
 		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612412",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612413",
 		"price": "10,00 kr.",
-		"quality": "K-3",
+		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -8806,25 +8701,25 @@
 	{
 		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
 		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612414",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
 		"price": "5,00 kr.",
-		"quality": "K-2",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
 		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612415",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
 		"price": "5,00 kr.",
-		"quality": "K-2",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
 		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612416",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -9258,20 +9153,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Through The Haze",
-		"artist": "Innocent Blood",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608269",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "a2cd7f87-97ea-4d48-9319-998cc2d5af77",
-			"albumTitle": "[untitled]",
-			"artist": "Blood Axis, Robert N. Taylor",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Rebeller Uden Sag",
@@ -11593,20 +11474,6 @@
 		}
 	},
 	{
-		"albumTitle": "Discolized",
-		"artist": "Kato",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608361",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "01b320f1-6de1-44f5-9966-9bd0552fbd24",
-			"albumTitle": "Discolized",
-			"artist": "KATO",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "One Of The Boys (509992 29139 2)",
 		"artist": "Katy Perry",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610219",
@@ -11932,20 +11799,6 @@
 		}
 	},
 	{
-		"albumTitle": "Midt Om Natten",
-		"artist": "Kim Larsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610229",
-		"price": "25,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b690a9a6-b6f8-3bd8-bc80-ebc824b2c440",
-			"albumTitle": "Midt om natten",
-			"artist": "Kim Larsen",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "En Lille Pose Støj (2-CD/1-DVD-box) (digipack)",
 		"artist": "Kim Larsen & Kjukken",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612510",
@@ -12235,9 +12088,9 @@
 	{
 		"albumTitle": "Blidt Over Dig (cover er lidt falmet)",
 		"artist": "Lars Hug",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612526",
-		"price": "10,00 kr.",
-		"quality": "K-2",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605337",
+		"price": "5,00 kr.",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -15550,15 +15403,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Night Club",
-		"artist": "Mr. President",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610305",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Home Like A Glove (mpcd 0411.2)",
 		"artist": "Muffi Mach",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501592",
@@ -15830,15 +15674,6 @@
 		}
 	},
 	{
-		"albumTitle": "DanmarkDenmark (1-CD/1-DVD)",
-		"artist": "Nephew",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610314",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Interkom Kom Ind",
 		"artist": "Nephew",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610315",
@@ -15885,20 +15720,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Crazy, Lazy City",
-		"artist": "News",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612676",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "4c1b65fb-5c9b-34f5-9605-3fb98fa2e928",
-			"albumTitle": "Crazy, Lazy City",
-			"artist": "News",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Great News",
 		"artist": "News",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411222",
@@ -15939,15 +15760,6 @@
 			"artist": "News",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Jeg Elsker Dig  Alletiders News (987 172 2)",
-		"artist": "News",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612678",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Get Inside",
@@ -16436,20 +16248,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Getting Better",
-		"artist": "One Two",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12509338",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "70c29249-50d9-3444-b486-2f0343f83b90",
-			"albumTitle": "Getting Better",
-			"artist": "One Two",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Hvide Løgne",
@@ -17143,20 +16941,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Both Sides",
-		"artist": "Phil Collins",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610352",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "777aecbd-a9d4-3751-babf-fafd590e16f8",
-			"albumTitle": "Both Sides",
-			"artist": "Phil Collins",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "But Seriously",
 		"artist": "Phil Collins",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502567",
@@ -17164,48 +16948,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Dance Into The Light",
-		"artist": "Phil Collins",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608457",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "364ced42-7450-3b3c-9c74-86835df39290",
-			"albumTitle": "Dance Into the Light",
-			"artist": "Phil Collins",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Hello, I Must Be Going!",
-		"artist": "Phil Collins",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610353",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "5143705a-f34a-3e92-96e9-cff32308a508",
-			"albumTitle": "Hello, I Must Be Going!",
-			"artist": "Phil Collins",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Testify",
-		"artist": "Phil Collins",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608458",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b0a928dc-45c3-3735-ad13-82f5c7cd3b04",
-			"albumTitle": "Testify",
-			"artist": "Phil Collins",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Phil Wickham (39032)",
@@ -17616,15 +17358,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Ghetto Supastar",
-		"artist": "Pras",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32306065",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The Real Home (Fønix)",
 		"artist": "Premartha, Oskar Werner",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406486",
@@ -17683,20 +17416,6 @@
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "My Secret Lover",
-		"artist": "Private",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608466",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "12c84488-1406-32a8-9a43-d6e3c716c936",
-			"albumTitle": "My Secret Lover",
-			"artist": "Private",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "A Whiter Shade Of Pale (si 646122)",
@@ -18126,20 +17845,6 @@
 		}
 	},
 	{
-		"albumTitle": "Før Vi Mødte Dig",
-		"artist": "Rasmus Seebach",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610378",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "54e07aa9-d085-42e5-9152-d985abc71329",
-			"albumTitle": "Før vi mødte dig",
-			"artist": "Rasmus Seebach",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Mer' End Kærlighed",
 		"artist": "Rasmus Seebach",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503528",
@@ -18181,15 +17886,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612775",
 		"price": "15,00 kr.",
 		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "In And Out of Control (digipack)",
-		"artist": "Raveonettes",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612776",
-		"price": "15,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -18259,15 +17955,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32406286",
 		"price": "2,00 kr.",
 		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Too",
-		"artist": "Ray Dee Ohh",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12407375",
-		"price": "10,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -19000,20 +18687,6 @@
 		}
 	},
 	{
-		"albumTitle": "I Got Tattooed",
-		"artist": "Ron Hacker",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608484",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "043654d5-57b7-4cb2-9041-9fd0c97021c9",
-			"albumTitle": "I Got Tattooed",
-			"artist": "Ron Hacker",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Lord Of The Dance (Michael Flatley)",
 		"artist": "Ronan Hardiman",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605406",
@@ -19582,15 +19255,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Tro På Dig Selv (elcd 90207)",
-		"artist": "Sandra Monique",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411426",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "1996",
 		"artist": "Sanne Salomonsen",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610431",
@@ -19638,9 +19302,9 @@
 	{
 		"albumTitle": "In A New York Minute",
 		"artist": "Sanne Salomonsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612831",
-		"price": "10,00 kr.",
-		"quality": "K-3",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612832",
+		"price": "5,00 kr.",
+		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {
 			"releaseGroupId": "a4ccc9b8-cd94-3f84-b057-17ef4827328c",
@@ -22912,9 +22576,9 @@
 	{
 		"albumTitle": "Simply The Best (79 6630 2)",
 		"artist": "Tina Turner",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612934",
-		"price": "5,00 kr.",
-		"quality": "K-4",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612933",
+		"price": "10,00 kr.",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -23144,15 +22808,6 @@
 			"artist": "Tori Amos",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "A La Plage",
-		"artist": "Totalpetroleum",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610532",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "I Eat Cannibals (22557cd)",
@@ -23519,34 +23174,6 @@
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Det Går Fremad",
-		"artist": "Tøsedrengene",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610549",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "5a51003f-c18d-409b-a244-4005d739e233",
-			"albumTitle": "... Det går fremad!",
-			"artist": "Tøsedrengene",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "I Sikre Hænder",
-		"artist": "Tøsedrengene",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512584",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "94afca5f-3dfe-4ff1-af2d-582137332d62",
-			"albumTitle": "I Sikre Hænder",
-			"artist": "Tøsedrengene",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Achtung Baby",
@@ -24758,20 +24385,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Happy Fool",
-		"artist": "Zididada",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608589",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "380907c4-4b06-3d68-a5f3-51e53eb86a8c",
-			"albumTitle": "Happy Fool",
-			"artist": "Zididada",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Have A Zididada Day",
