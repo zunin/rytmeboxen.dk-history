@@ -165,15 +165,6 @@
 		}
 	},
 	{
-		"albumTitle": "30",
-		"artist": "Adele",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612008",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Songs Of Sanctuary",
 		"artist": "Adiemus",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612009",
@@ -213,34 +204,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Like Red On A Rose",
-		"artist": "Alan Jackson",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610006",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "22ee5d09-7dd1-3789-b7f2-b93b85296aef",
-			"albumTitle": "Like Red on a Rose",
-			"artist": "Alan Jackson",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "When Somebody Loves You",
-		"artist": "Alan Jackson",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610007",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "80f35202-be3a-3a80-8d70-552ad3241099",
-			"albumTitle": "When Somebody Loves You",
-			"artist": "Alan Jackson",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Live (9902230)",
@@ -479,15 +442,6 @@
 			"artist": "Allan Olsen",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Rygter Fra Randområderne (2-CD-box)",
-		"artist": "Allan Olsen & Norlan",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612029",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "The Spell",
@@ -1206,15 +1160,6 @@
 			"artist": "B.B. King, Eric Clapton",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Version 2.0",
-		"artist": "B.Boys",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605031",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Baby Animals (pd 90580)",
@@ -2187,20 +2132,6 @@
 		}
 	},
 	{
-		"albumTitle": "Birthe",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610043",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "4518e666-57d9-4f1d-93d4-e152a10e62e8",
-			"albumTitle": "Birthe",
-			"artist": "Birthe Kjær",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Birthe (NY I folie)",
 		"artist": "Birthe Kjær",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612120",
@@ -2208,34 +2139,6 @@
 		"quality": "K-1",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Hvorfor Er Kærligheden Rød?",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610044",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b5acfd6c-62b5-4f70-87ad-56e556dd57df",
-			"albumTitle": "Hvorfor er kærligheden rød?",
-			"artist": "Birthe Kjær",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Jeg Ka' Ikke La' Vær'",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612121",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "54657727-02de-4008-8f20-30fc90418b01",
-			"albumTitle": "Jeg Ka' Ikke La' Vær'",
-			"artist": "Birthe Kjær",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Let It Snow",
@@ -2270,24 +2173,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Længe Leve Livet",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610045",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Mine Favoritter (81823)",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612124",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "På En Fransk Altan",
 		"artist": "Birthe Kjær",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503039",
@@ -2322,20 +2207,6 @@
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Som En Fugl I Det Fri",
-		"artist": "Birthe Kjær",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610048",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "c27660fe-96c0-4e32-9d55-6993bb7e7c3d",
-			"albumTitle": "Som En Fugl I Det Fri",
-			"artist": "Birthe Kjær",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Vildt Forelsket",
@@ -2704,15 +2575,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Hard Rain",
-		"artist": "Bob Dylan",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612139",
-		"price": "25,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Highway 61 Revisited",
 		"artist": "Bob Dylan",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612140",
@@ -2755,34 +2617,6 @@
 			"releaseGroupId": "dad1dada-1fda-3186-beb7-3bc80e90f9e0",
 			"albumTitle": "Time Out of Mind",
 			"artist": "Bob Dylan",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Under The Red Sky",
-		"artist": "Bob Dylan",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612144",
-		"price": "25,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "8d231aa3-4a4e-306a-a3f9-4421e846bb1a",
-			"albumTitle": "Under the Red Sky",
-			"artist": "Bob Dylan",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Before The Flood (2-CD-box) (cd 22137)",
-		"artist": "Bob Dylan & The Band",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612145",
-		"price": "30,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b65c6ebc-9dd1-357c-bd65-131b04f0ebd1",
-			"albumTitle": "Self Titled",
-			"artist": "The Band Who Knew Too Much",
 			"type": "Album"
 		}
 	},
@@ -6168,15 +6002,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Goodbye Yellow Brick Road (528 159-2)",
-		"artist": "Elton John",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612318",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Greatest Hits (brcd14)",
 		"artist": "Elton John",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610124",
@@ -6583,20 +6408,6 @@
 		"musicbrainz": {
 			"releaseGroupId": "ac954fa2-8c31-3667-aa2d-8be1e93c54bc",
 			"albumTitle": "A Day Without Rain",
-			"artist": "Enya",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "And Winter Came...",
-		"artist": "Enya",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610133",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "289a0459-65d8-305a-aa7d-15b6e7ee329c",
-			"albumTitle": "And Winter Came…",
 			"artist": "Enya",
 			"type": "Album"
 		}
@@ -7523,15 +7334,6 @@
 			"artist": "Franz Ferdinand",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "The Freddie Mercury Album (7 80999 2)",
-		"artist": "Freddie Mercury",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612359",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Souvenirs De France (3-CD/1-CD-single) (067 262-2) (signeret) (spec.cover)",
@@ -9950,28 +9752,10 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Hvide vinter Juletid",
-		"artist": "Jodle Birge",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612460",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Jodle Birge (cd 1507)",
 		"artist": "Jodle Birge",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612461",
 		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Mine 32 Bedste (2-CD) (24227-2)",
-		"artist": "Jodle Birge",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608307",
-		"price": "15,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -12188,20 +11972,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Engang Drog Vi Ud For At Slå Tiden Ihjel",
-		"artist": "Lars Lilholt",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612530",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "a087ca52-3130-3d95-9d41-91aef1d32055",
-			"albumTitle": "Engang drog vi ud for at slå tiden ihjel",
-			"artist": "Lars Lilholt",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Et Ekko Af Sommer  Live",
@@ -15590,20 +15360,6 @@
 		}
 	},
 	{
-		"albumTitle": "Landing On Water",
-		"artist": "Neil Young",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612669",
-		"price": "25,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "968a1103-f76f-3b23-92db-a3b195b55654",
-			"albumTitle": "Landing on Water",
-			"artist": "Neil Young",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Unplugged (9362-45310-2)",
 		"artist": "Neil Young",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612670",
@@ -16657,20 +16413,6 @@
 		}
 	},
 	{
-		"albumTitle": "The Rhythm Of The Saints",
-		"artist": "Paul Simon",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612720",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "9c08260c-d558-391b-ae2b-aba11b9793d8",
-			"albumTitle": "The Rhythm of the Saints",
-			"artist": "Paul Simon",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "From Time To Time  The Singles Collection (468825 2)",
 		"artist": "Paul Young",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608456",
@@ -17381,20 +17123,6 @@
 		}
 	},
 	{
-		"albumTitle": "Last Of The Independents",
-		"artist": "Pretenders",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608465",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "daf3941f-a574-36f5-8e66-74b617255d3b",
-			"albumTitle": "Last of the Independents",
-			"artist": "Pretenders",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "The Singles (242229-2)",
 		"artist": "Pretenders",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12601462",
@@ -17407,15 +17135,6 @@
 			"artist": "Pretenders",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Viva El Amor!",
-		"artist": "Pretenders",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612751",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "A Whiter Shade Of Pale (si 646122)",
@@ -17504,15 +17223,6 @@
 			"artist": "The Pussycat Dolls",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "De Bedste Til Tiden (46727cd)",
-		"artist": "På Slaget 12",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12412593",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Hjem Til Århus  18 Hits (4919cd)",
@@ -19131,62 +18841,6 @@
 		}
 	},
 	{
-		"albumTitle": "3.0",
-		"artist": "Safri Duo",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603444",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "45edb88c-0c1b-3448-9093-0dff62856e47",
-			"albumTitle": "3.0",
-			"artist": "Safri Duo",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "3.5 (2-CD)",
-		"artist": "Safri Duo",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610425",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "e57f7b15-9a9f-4255-9174-fe678e14840c",
-			"albumTitle": "[untitled]",
-			"artist": "Second Family Band, Jooklo Duo, Peaking Lights",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Episode II / The Remix Edition (2-CD)",
-		"artist": "Safri Duo",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610426",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "e57f7b15-9a9f-4255-9174-fe678e14840c",
-			"albumTitle": "[untitled]",
-			"artist": "Second Family Band, Jooklo Duo, Peaking Lights",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Origins",
-		"artist": "Safri Duo",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610428",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "daddd597-ed1a-350d-ba3c-988bce3a49e8",
-			"albumTitle": "Origins",
-			"artist": "Safri Duo",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Back Into Your System (063 651-2)",
 		"artist": "Saliva",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502584",
@@ -19600,15 +19254,6 @@
 			"artist": "The Savage Rose",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "In The Plain",
-		"artist": "Savage Rose",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612841",
-		"price": "20,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Månebarn",
