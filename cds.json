@@ -69,15 +69,6 @@
 		}
 	},
 	{
-		"albumTitle": "Gold  Greatest Hits (517 007-2)",
-		"artist": "Abba",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612004",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The Love Songs (pwks 564)",
 		"artist": "Abba",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610002",
@@ -923,20 +914,6 @@
 		}
 	},
 	{
-		"albumTitle": "Aquarius",
-		"artist": "Aqua",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607015",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "587d87a6-4836-3860-89d7-8c26aefdd9bc",
-			"albumTitle": "Aquarius",
-			"artist": "Aqua",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Aretha Franklin (onn 58)",
 		"artist": "Aretha Franklin",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612059",
@@ -1443,15 +1420,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612088",
 		"price": "10,00 kr.",
 		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Three Kisses Of Love (22523cd)",
-		"artist": "Bee Gees",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612091",
-		"price": "10,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -2108,20 +2076,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Debut",
-		"artist": "Björk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608076",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "6891a28c-5865-36e2-9e5f-c9fac1d3595f",
-			"albumTitle": "Debut",
-			"artist": "Björk",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Kun For Sjov",
 		"artist": "Bjørn & Johnny",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409048",
@@ -2131,36 +2085,9 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "36 Fuldtræffere + 2 (2-CD) (81391)",
-		"artist": "Bjørn & Okay",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12602033",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Går I Luften",
-		"artist": "Bjørn & Okay",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610049",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Største Hits (js 43497)",
 		"artist": "Bjørn & Okay",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603053",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Ta'r Kegler",
-		"artist": "Bjørn & Okay",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501039",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -2286,20 +2213,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The E.N.D.",
-		"artist": "Black Eyed Peas",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610053",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "bb022fc8-55f5-4f4d-82d9-0b504099a3b1",
-			"albumTitle": "The E•N•D",
-			"artist": "Black Eyed Peas",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Bedtime Prayers",
 		"artist": "Blinded Colody",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512136",
@@ -2330,20 +2243,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "One Fierce Beer Coaster",
-		"artist": "Bloodhound Gang",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612135",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "70031f6f-0889-3230-aead-e389ac9409c0",
-			"albumTitle": "One Fierce Beer Coaster",
-			"artist": "Bloodhound Gang",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Music From The Soundtrack (7567-82787-2)",
@@ -2469,15 +2368,6 @@
 		"artist": "Bohica",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512157",
 		"price": "25,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Cross Road  The Best Of (522 936-2)",
-		"artist": "Bon Jovi",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502065",
-		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -2610,15 +2500,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607033",
 		"price": "10,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Cooley High Harmony",
-		"artist": "Boyz II Men",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610055",
-		"price": "5,00 kr.",
-		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -3222,20 +3103,6 @@
 		}
 	},
 	{
-		"albumTitle": "Super Extra Gravity",
-		"artist": "Cardigans",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610067",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "7f423853-9496-3d0a-ab98-92de1d942aa4",
-			"albumTitle": "Super Extra Gravity",
-			"artist": "The Cardigans",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Blue Suede Shoes (22525cd)",
 		"artist": "Carl Perkins",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603082",
@@ -3782,15 +3649,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Use Your Brain",
-		"artist": "Clawfinger",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610071",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Greatest Hits Live, Volume 1 (81774)",
 		"artist": "Clazz",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12410199",
@@ -3942,20 +3800,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Sway",
-		"artist": "Colorblind",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608141",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "868117d4-d6fe-4d1b-824e-fe337203578f",
-			"albumTitle": "Sway",
-			"artist": "Colorblind",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Music From The Original Motion Picture Soundtrack, Volume 1",
 		"artist": "Commitments",
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32406039",
@@ -3977,15 +3821,6 @@
 			"artist": "Louis Armstrong",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Music To Drive By",
-		"artist": "Comptons Most Wanted",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608144",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Bedste Sange (2-CD) (5050466-6793-2-1)",
@@ -4136,15 +3971,6 @@
 			"artist": "Creamy",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Best Of  24 CCR Classics (fan-30870-02)",
-		"artist": "Creedence Clearwater Revival",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612205",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Scandinavian Collection (ccr 24)",
@@ -5093,15 +4919,6 @@
 		}
 	},
 	{
-		"albumTitle": "The Very Best Of (88697060742)",
-		"artist": "Dolly Parton",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612289",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Music For The Mozart Effect, Volume 4 / Focus & Clarity: Music For Projects & Study (2-CD-box)",
 		"artist": "Don Campbell",
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32310279",
@@ -5859,15 +5676,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Stigma",
-		"artist": "EMF",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608198",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Big Big World (umd 87162)",
 		"artist": "Emilia",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612327",
@@ -5980,15 +5788,6 @@
 		"albumTitle": "Erann (886970060929)",
 		"artist": "Erann DD",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612331",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest Hits (88691974982)",
-		"artist": "Erann DD",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610138",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -6562,20 +6361,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Cry",
-		"artist": "Faith Hill",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607085",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "145e1183-d6bd-3236-a040-ca9fe0d234c7",
-			"albumTitle": "Cry",
-			"artist": "Faith Hill",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Live At The Brixton Academy (828 238-2)",
 		"artist": "Faith No More",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12510186",
@@ -6627,20 +6412,6 @@
 			"releaseGroupId": "5a4599e9-7ec3-3346-8997-5d5f33377c78",
 			"albumTitle": "The Dutchess",
 			"artist": "Fergie",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Shine",
-		"artist": "Fielfraz",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12509154",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "acbcf513-becd-35be-bc7c-2420e5530786",
-			"albumTitle": "Shine!",
-			"artist": "Fielfraz",
 			"type": "Album"
 		}
 	},
@@ -7328,15 +7099,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "16 Tracks (kbcd 053)",
-		"artist": "Gloria Gaynor",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12408160",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "I'll Be There (cowcd 1005)",
 		"artist": "Gloria Gaynor",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406227",
@@ -7442,15 +7204,6 @@
 		"artist": "Gramophone",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12405244",
 		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Grand Avenue (1) (592 742-2)",
-		"artist": "Grand Avenue",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32409036",
-		"price": "2,00 kr.",
 		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
@@ -8539,20 +8292,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Some Kind Of Trouble",
-		"artist": "James Blunt",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605265",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "142698ec-a131-4d34-bd3f-240e13e3b429",
-			"albumTitle": "Some Kind of Trouble",
-			"artist": "James Blunt",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Live (gfs 030)",
 		"artist": "James Brown",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12601306",
@@ -8721,15 +8460,6 @@
 			"artist": "Jamie Walters",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Rock Dust Light Star",
-		"artist": "Jamiroquai",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610170",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Recital Janet Baker (Mozart) (4509-98497-2)",
@@ -9376,15 +9106,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Midnat  AM / PM (bonus) (2-CD) (digipack) (cover er lidt I stykker)",
-		"artist": "Joey Moe",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608323",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Moetown",
 		"artist": "Joey Moe",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610182",
@@ -9822,15 +9543,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610192",
 		"price": "10,00 kr.",
 		"quality": "K-1",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Godmorgen Verden",
-		"artist": "Johnny Hansen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411087",
-		"price": "10,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -11063,15 +10775,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Be Cool (digipack)",
-		"artist": "L.D.M. & D' S.P.L.I.F. Click",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32501073",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Freakeao",
 		"artist": "Laberinto",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608373",
@@ -11145,15 +10848,6 @@
 		"artist": "Lars Hug",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605337",
 		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Kiss & Hug From A Happy Boy",
-		"artist": "Lars Hug",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502438",
-		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -12397,15 +12091,6 @@
 		}
 	},
 	{
-		"albumTitle": "To Rap My World Around You",
-		"artist": "Lucas",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406393",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Donizetti (417 638-2)",
 		"artist": "Luciano Pavarotti",
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32607028",
@@ -12418,15 +12103,6 @@
 			"artist": "Luciano Bagnasco",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Lucy Pearl (8 49393 2)",
-		"artist": "Lucy Pearl",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501550",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "My Side Of Town  The U.S. Version (955 047-2)",
@@ -12465,15 +12141,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Bizarre Fruit",
-		"artist": "M People",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501551",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "On How Life Is",
 		"artist": "Macy Gray",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612587",
@@ -12493,15 +12160,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612588",
 		"price": "10,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Polyester Embassy",
-		"artist": "Madison Avenue",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406397",
-		"price": "5,00 kr.",
-		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -12583,20 +12241,6 @@
 		"musicbrainz": {
 			"releaseGroupId": "3cffc8d8-b79c-3dfe-9aee-3abb5885eba4",
 			"albumTitle": "Det krøllede håb",
-			"artist": "Magtens Korridorer",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Friværdi",
-		"artist": "Magtens Korridorer",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607166",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "80196e8e-9f05-3737-a358-4ac3cd47bb12",
-			"albumTitle": "Friværdi",
 			"artist": "Magtens Korridorer",
 			"type": "Album"
 		}
@@ -12974,20 +12618,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Hands All Over",
-		"artist": "Maroon 5",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610282",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "a097ca51-85d5-4109-8e0f-55189a70cb9b",
-			"albumTitle": "Hands All Over",
-			"artist": "Maroon 5",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Heartless Is More",
 		"artist": "Marvel Hill",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608416",
@@ -13200,20 +12830,6 @@
 			"releaseGroupId": "b5a26622-a5fc-33a6-b4d3-57e9ce53b444",
 			"albumTitle": "Bat Out of Hell III: The Monster Is Loose",
 			"artist": "Meat Loaf",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Velkommen Til Medina",
-		"artist": "Medina",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612631",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "59ea37b8-eb61-4ff3-9e19-42189d5ac15a",
-			"albumTitle": "Velkommen til Medina",
-			"artist": "Medina",
 			"type": "Album"
 		}
 	},
@@ -13661,20 +13277,6 @@
 		"musicbrainz": {
 			"releaseGroupId": "7b429dae-00d0-3e2e-a2a4-f88c88bd1f69",
 			"albumTitle": "Life in Cartoon Motion",
-			"artist": "MIKA",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "The Boy Who Knew Too Much",
-		"artist": "Mika",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608427",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "f702924c-b16f-4bf0-a389-ad81218cd578",
-			"albumTitle": "The Boy Who Knew Too Much",
 			"artist": "MIKA",
 			"type": "Album"
 		}
@@ -14324,20 +13926,6 @@
 		}
 	},
 	{
-		"albumTitle": "Loose",
-		"artist": "Nelly Furtado",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607241",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "723dcf4d-800e-3479-87fb-ba5b9594e375",
-			"albumTitle": "Loose",
-			"artist": "Nelly Furtado",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Interkom Kom Ind",
 		"artist": "Nephew",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610315",
@@ -14421,20 +14009,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The Album",
-		"artist": "Nice Device",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32501111",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "db8303bb-6a40-3c34-b122-78838764d38f",
-			"albumTitle": "The Album",
-			"artist": "Nice Device",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Flying",
 		"artist": "Nice Little Penguins",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501598",
@@ -14451,20 +14025,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Nocturama",
-		"artist": "Nick Cave And The Bad Seeds",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612683",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "29c29d84-1642-3217-b7b0-161d45b01487",
-			"albumTitle": "Nocturama",
-			"artist": "Nick Cave & the Bad Seeds",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "En Halv Time Tidligere",
@@ -14862,15 +14422,6 @@
 			"artist": "One Minute Silence",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Dreaming Out Loud (0602517547421)",
-		"artist": "One Republic",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501607",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Dreaming Out Loud (0602517547421)",
@@ -15567,20 +15118,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Missundaztood",
-		"artist": "Pink",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607273",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "a9f76b42-ac5f-4b75-a69c-28c2c27e8f6b",
-			"albumTitle": "Can’t Take Me Home / Missundaztood",
-			"artist": "P!nk",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "The Wall (2-CD-box) (c2k 68519)",
 		"artist": "Pink Floyd",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612733",
@@ -15693,15 +15230,6 @@
 			"artist": "Poisonblack",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Greatest Hits (540 030-2) (cover er falmet)",
-		"artist": "Police",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612737",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Største Hits (537 569-2)",
@@ -16155,20 +15683,6 @@
 		}
 	},
 	{
-		"albumTitle": "Made In Heaven",
-		"artist": "Queen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608471",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "780e6a16-9384-307d-ae65-02e1d6313753",
-			"albumTitle": "Made in Heaven",
-			"artist": "Queen",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Automatic For The People",
 		"artist": "R.E.M.",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610368",
@@ -16222,15 +15736,6 @@
 			"artist": "R.E.M.",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Up",
-		"artist": "R.E.M.",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409298",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Ducks And Drakes",
@@ -16375,46 +15880,10 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Mer' End Kærlighed",
-		"artist": "Rasmus Seebach",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503528",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Mer' End Kærlighed (1-CD/1-DVD) (digipack)",
-		"artist": "Rasmus Seebach",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12410747",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Rasmus Seebach (1) (apcd 60230)",
 		"artist": "Rasmus Seebach",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610380",
 		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Chain Gang Of Love",
-		"artist": "Raveonettes",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612775",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Pretty In Black",
-		"artist": "Raveonettes",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612777",
-		"price": "5,00 kr.",
 		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
@@ -16432,15 +15901,6 @@
 			"artist": "Ray Charles",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "I Can't Stop Loving You (472838 2)",
-		"artist": "Ray Charles",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411355",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Other People's Lives",
@@ -17353,29 +16813,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Ruby Fruit Jungle (1) (481624-2)",
-		"artist": "Ruby Fruit Jungle",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411412",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Scram",
-		"artist": "Ruby Fruit Jungle",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411413",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "7da3925b-bb74-3e8d-bf66-7ec3f3046af4",
-			"albumTitle": "Scram",
-			"artist": "Ruby Fruit Jungle",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Scram",
@@ -19134,20 +18571,6 @@
 		}
 	},
 	{
-		"albumTitle": "Whaler",
-		"artist": "Sophie B. Hawkins",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608521",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "3bbcb74c-0db9-389d-8d4f-2c36a311d190",
-			"albumTitle": "Whaler",
-			"artist": "Sophie B. Hawkins",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Circle Hits The Frame / Best Of (017 146-2)",
 		"artist": "Sort Sol",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610477",
@@ -19550,15 +18973,6 @@
 		}
 	},
 	{
-		"albumTitle": "Song Review  A Greatest Hits Collection (530 757-2)",
-		"artist": "Stevie Wonder",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610487",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Perfect View (recd 7909)",
 		"artist": "Sticks 'n' Fire",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411526",
@@ -19756,24 +19170,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Overloaded  The Singles Collection",
-		"artist": "Sugababes",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32607043",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Taller In More Ways",
-		"artist": "Sugababes",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409352",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Taller In More Ways",
 		"artist": "Sugababes",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409352",
@@ -19942,15 +19338,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32406335",
 		"price": "2,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Swan Lee (1) (cover er falmet)",
-		"artist": "Swan Lee",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612897",
-		"price": "10,00 kr.",
-		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -20211,15 +19598,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610499",
 		"price": "10,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "6pac",
-		"artist": "T'N'G",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32607045",
-		"price": "2,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -20766,20 +20144,6 @@
 		}
 	},
 	{
-		"albumTitle": "Honeyburst",
-		"artist": "Tim Christensen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502619",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "23fb4fbd-a558-3435-acab-f35b9091989d",
-			"albumTitle": "Honeyburst",
-			"artist": "Tim Christensen",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Secrets On Parade",
 		"artist": "Tim Christensen",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605446",
@@ -20792,15 +20156,6 @@
 			"artist": "Tim Christensen",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Timbaland Presents: Shock Value",
-		"artist": "Timbaland",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409405",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Me And My Favourites",
@@ -21176,15 +20531,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12602466",
 		"price": "20,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Invisible Band",
-		"artist": "Travis",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32404119",
-		"price": "2,00 kr.",
-		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -21689,20 +21035,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "High On A Happy Vibe",
-		"artist": "Urban Cookie Collective",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32607048",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b57c832b-b39b-35d7-8098-bf1f2c039418",
-			"albumTitle": "High on a Happy Vibe",
-			"artist": "Urban Cookie Collective",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Exit The Dragon",
@@ -24955,34 +24287,11 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "I Swear",
-		"artist": "Single / Maxi  All-4-One",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608013",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {
-			"releaseGroupId": "c58134ba-f061-3a4e-b7f7-1da9ac140e27",
-			"albumTitle": "All‐4‐One",
-			"artist": "All‐4‐One",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Tryinī To Tell Ya",
 		"artist": "Single / Maxi  Andru Donalds",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22505063",
 		"price": "5,00 kr.",
 		"quality": "K-2",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "2 Times",
-		"artist": "Single / Maxi  Ann Lee",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608014",
-		"price": "5,00 kr.",
-		"quality": "K-3",
 		"type": "Single",
 		"musicbrainz": {}
 	},
@@ -25068,15 +24377,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Baby I Love Your Way",
-		"artist": "Single / Maxi  Big Mountain",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608017",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Romeo",
 		"artist": "Single / Maxi  Blå Øjne",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608018",
@@ -25100,20 +24400,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Love Me For A Reason",
-		"artist": "Single / Maxi  Boyzone",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608019",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {
-			"releaseGroupId": "880d500e-0c1e-46d8-85fe-59297d9758b7",
-			"albumTitle": "Love Me for a Reason: The Collection",
-			"artist": "Boyzone",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Picture Of You",
 		"artist": "Single / Maxi  Boyzone",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22505071",
@@ -25126,15 +24412,6 @@
 		"albumTitle": "Bohemian Rhapsody",
 		"artist": "Single / Maxi  Braids",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608020",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "(Everything I Do) I Do For You",
-		"artist": "Single / Maxi  Bryan Adams",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608021",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Single",
@@ -25192,15 +24469,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608027",
 		"price": "5,00 kr.",
 		"quality": "K-2",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Brimful Of Asha",
-		"artist": "Single / Maxi  Cornershop",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22408056",
-		"price": "5,00 kr.",
-		"quality": "K-4",
 		"type": "Single",
 		"musicbrainz": {}
 	},
@@ -25304,15 +24572,6 @@
 		"albumTitle": "Im Walking",
 		"artist": "Single / Maxi  Fats Domino",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608038",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Killing Me Softly",
-		"artist": "Single / Maxi  Fugees",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608039",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Single",
@@ -25513,15 +24772,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "No Tengo Dinero",
-		"artist": "Single / Maxi  Los Unbrellos",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608046",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Endless Love",
 		"artist": "Single / Maxi  Luther Vandross & Mariah Carey",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608047",
@@ -25552,20 +24802,6 @@
 		"quality": "K-3",
 		"type": "Single",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "To Be With You",
-		"artist": "Single / Maxi  Mr. Big",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608049",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Single",
-		"musicbrainz": {
-			"releaseGroupId": "b3776773-1712-45af-81cc-fa3f737032d5",
-			"albumTitle": "To Be With You",
-			"artist": "Mr. Big",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Read This",
@@ -25654,15 +24890,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Ghetto Superstar",
-		"artist": "Single / Maxi  Pras Michel",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608051",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Whose Fist Is This Anyway",
 		"artist": "Single / Maxi  Prong",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22404195",
@@ -25732,15 +24959,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Cotton Eye Joe",
-		"artist": "Single / Maxi  Rednex",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608055",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Old Pop In An Oak",
 		"artist": "Single / Maxi  Rednex",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608056",
@@ -25762,15 +24980,6 @@
 		"albumTitle": "Secret Love",
 		"artist": "Single / Maxi  Roméo",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22408090",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "If Tomorrow Never Comes",
-		"artist": "Single / Maxi  Ronan Keating",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22505097",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Single",
@@ -25957,15 +25166,6 @@
 		"albumTitle": "Shalala Lala",
 		"artist": "Single / Maxi  Vengaboys",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608063",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Single",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Uptown Girl",
-		"artist": "Single / Maxi  Westlife",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608064",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Single",
