@@ -2414,10 +2414,10 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Heart & Soul  3 Rock Classics (5350092)",
+		"albumTitle": "Heart & Soul  13 Rock Classics (5350092)",
 		"artist": "Bonnie Tyler",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12601038",
-		"price": "5,00 kr.",
+		"price": "10,00 kr.",
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
@@ -5137,6 +5137,15 @@
 		"musicbrainz": {}
 	},
 	{
+		"albumTitle": "Endlessly",
+		"artist": "Duffy",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612301",
+		"price": "10,00 kr.",
+		"quality": "K-3",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
 		"albumTitle": "Rockferry",
 		"artist": "Duffy",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610117",
@@ -5712,6 +5721,15 @@
 		"musicbrainz": {}
 	},
 	{
+		"albumTitle": "The Cross Of Changes (2)",
+		"artist": "Enigma",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12508148",
+		"price": "10,00 kr.",
+		"quality": "K-3",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
 		"albumTitle": "The Screen Behind The Mirror",
 		"artist": "Enigma",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610130",
@@ -6221,15 +6239,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32404026",
 		"price": "2,00 kr.",
 		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest Hits (pd 74856)",
-		"artist": "Eurythmics",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612340",
-		"price": "10,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -7313,20 +7322,20 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The First 40 Years (2-CD) (559 211-2)",
-		"artist": "Hank Marvin & The Shadows",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608244",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The First 40 Years (2-Cd) (559 211-2)",
 		"artist": "Hank Marvin & The Shadows",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610159",
 		"price": "10,00 kr.",
 		"quality": "K-4",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
+		"albumTitle": "The First 40 Years (2-CD) (559 211-2)",
+		"artist": "Hank Marvin & The Shadows",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608244",
+		"price": "15,00 kr.",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -7718,51 +7727,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Greatest  And Still Going Strong (74321311802)",
-		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612413",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
-		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
-		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
-		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Greatest  And Still Going Strong (74321311802) (cover er lidt falmet)",
-		"artist": "Henning Stærk",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612417",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Hard To Handle",
 		"artist": "Henning Stærk",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501445",
@@ -7987,18 +7951,13 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The Purple People Eater",
+		"albumTitle": "The Purple People Eater (220783-205)",
 		"artist": "Ian Gillan",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612427",
 		"price": "10,00 kr.",
 		"quality": "K-2",
 		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "0709c20f-7579-4f22-98a4-ce23ff1c505e",
-			"albumTitle": "The Purple People Eater",
-			"artist": "Ian Gillan",
-			"type": "Album"
-		}
+		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "The Purple People Eater (220783-205) (NY i folie)",
@@ -8999,15 +8958,6 @@
 			"artist": "Joe Zawinul",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Live (cdp 7934162)",
-		"artist": "Joe Cocker",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612462",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "No Ordinary World",
@@ -11846,6 +11796,15 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12412571",
 		"price": "10,00 kr.",
 		"quality": "K-2",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
+		"albumTitle": "The Collection (or 0001)",
+		"artist": "Little Richard",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512389",
+		"price": "5,00 kr.",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
