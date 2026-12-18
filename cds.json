@@ -13597,15 +13597,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Songs For Saxophone",
-		"artist": "Moonjam",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32409060",
-		"price": "2,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Ringleader Of The Tormentors (1-CD/1-DVD) limited edition (spec.cover)",
 		"artist": "Morrissey",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608437",
@@ -18256,20 +18247,6 @@
 		}
 	},
 	{
-		"albumTitle": "Til Deg",
-		"artist": "Sissel Kyrkjebø",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608514",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "c5c94912-1978-485b-a16a-c1ce713a2da4",
-			"albumTitle": "Til deg",
-			"artist": "Sissel",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Its About Time (74321 16611 2)",
 		"artist": "Sisters With Voices",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608515",
@@ -20765,15 +20742,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502625",
 		"price": "15,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Yndlingsbabe",
-		"artist": "TV-2",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503699",
-		"price": "15,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
