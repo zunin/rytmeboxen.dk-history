@@ -179,15 +179,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Philharmonics (plasr 195)",
-		"artist": "Agnes Obel",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502005",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Greatest Hits, Volume 3 (07863 66410 2)",
 		"artist": "Alabama",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608011",
@@ -344,15 +335,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406008",
 		"price": "5,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "En Gros (2-CD)",
-		"artist": "Allan Olsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612024",
-		"price": "20,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -694,15 +676,6 @@
 		"artist": "Anne Grete",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612047",
 		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Anne Linnet (88697 42064 2)",
-		"artist": "Anne Linnet",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612049",
-		"price": "15,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -2705,15 +2678,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Waking Up The Neighbours",
-		"artist": "Bryan Adams",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12405155",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Blue Skies",
 		"artist": "Bryan Duncan",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607039",
@@ -4458,15 +4422,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Nu Ka' Det Vist Ik' Bli' Meget Bedre",
-		"artist": "De Nattergale",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503098",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Kiss Me Honey, Honey",
 		"artist": "Dean Brothers",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603125",
@@ -4712,15 +4667,6 @@
 			"artist": "DevilDriver",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Tougher Than Love",
-		"artist": "Diana King",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32404019",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Tougher Than Love",
@@ -6206,20 +6152,6 @@
 		}
 	},
 	{
-		"albumTitle": "Before The Rain",
-		"artist": "Eternal",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502174",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "8c4c863c-160b-3b13-9ed4-3ff5dc9228ed",
-			"albumTitle": "Before the Rain",
-			"artist": "Eternal",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "I Have A Dream",
 		"artist": "Etta Cameron",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603190",
@@ -6785,15 +6717,6 @@
 		}
 	},
 	{
-		"albumTitle": "Garbage (1) (74321 29597-2)",
-		"artist": "Garbage",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406217",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Garbage (1) (74321-29597-2)",
 		"artist": "Garbage",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12601231",
@@ -7268,15 +7191,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The Collection (990482)",
-		"artist": "Grethe & Jørgen Ingmann",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612393",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Kærlighed (c 00132-2)",
 		"artist": "Grethe Ingmann",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612394",
@@ -7322,20 +7236,20 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The First 40 Years (2-Cd) (559 211-2)",
-		"artist": "Hank Marvin & The Shadows",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610159",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The First 40 Years (2-CD) (559 211-2)",
 		"artist": "Hank Marvin & The Shadows",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608244",
 		"price": "15,00 kr.",
 		"quality": "K-3",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
+		"albumTitle": "The First 40 Years (2-Cd) (559 211-2)",
+		"artist": "Hank Marvin & The Shadows",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610159",
+		"price": "10,00 kr.",
+		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -8932,20 +8846,6 @@
 		}
 	},
 	{
-		"albumTitle": "Cocker",
-		"artist": "Joe Cocker",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603245",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "17ceff22-7d47-348d-8a26-a0ba38a7d9f0",
-			"albumTitle": "Cocker",
-			"artist": "Joe Cocker",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Greatest Hits (4 98284 2)",
 		"artist": "Joe Cocker",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608318",
@@ -8986,15 +8886,6 @@
 			"artist": "Joe Cocker",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "The Best Of (0777 7 80512 2 0)",
-		"artist": "Joe Cocker",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503175",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "The Best Of (0777 7 80512 2 0)",
@@ -13936,20 +13827,6 @@
 		}
 	},
 	{
-		"albumTitle": "Great News",
-		"artist": "News",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411222",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "78898a06-79a2-3856-9879-10183d2a07b7",
-			"albumTitle": "Great News",
-			"artist": "News",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Get Inside",
 		"artist": "Nice Device",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12407192",
@@ -15725,20 +15602,6 @@
 		}
 	},
 	{
-		"albumTitle": "The Wedding Of All Things",
-		"artist": "Randi Laubek",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608474",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b842c8fe-5a7e-3417-8064-bd7cf4b0861c",
-			"albumTitle": "The Wedding of All Things",
-			"artist": "Randi Laubek",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Deliver Me Up (mpcd 4564.2)",
 		"artist": "Randi Winther",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501631",
@@ -16007,15 +15870,6 @@
 		"albumTitle": "Desperado",
 		"artist": "Richard Clayderman",
 		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32406288",
-		"price": "2,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Scandinavian Collection (823 066-2)",
-		"artist": "Richard Clayderman",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32404101",
 		"price": "2,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -16815,46 +16669,9 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Amazing Things",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612818",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "c43311e2-c744-392b-9235-f3f84f4fecba",
-			"albumTitle": "Amazing Things",
-			"artist": "Runrig",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Everything You See (digipack)",
 		"artist": "Runrig",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411415",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "In Search Of Angels",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610417",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "872a07de-e84e-3b5f-86b2-ba3df12bb2a1",
-			"albumTitle": "In Search of Angels",
-			"artist": "Runrig",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Live At Celtic Connections 2000 (rr 014)",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612819",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -16870,43 +16687,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Long Distance  The Best Of (8 54039 2)",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612821",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Mara",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608485",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "e62f2b14-d381-37b6-9f84-2682ed1c7c93",
-			"albumTitle": "Mara",
-			"artist": "Runrig",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Recovery",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610420",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "cf1288e7-5272-3935-8cd6-8e882177cda6",
-			"albumTitle": "Recovery",
-			"artist": "Runrig",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "The Best (5782632)",
 		"artist": "Runrig",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608487",
@@ -16914,29 +16694,6 @@
 		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Best (5782632)",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608487",
-		"price": "10,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Transmitting Live",
-		"artist": "Runrig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610422",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "62b008a6-087c-3d39-9989-4c5c43b37f43",
-			"albumTitle": "Transmitting Live",
-			"artist": "Runrig",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Cold Roses (2-CD) (spec.cover)",
@@ -17614,7 +17371,7 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "6 Rock 'n Greats (or 0029)",
+		"albumTitle": "16 Rock 'n Greats (or 0029)",
 		"artist": "Shakinī Stevens & The Sunsets",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12602367",
 		"price": "10,00 kr.",
