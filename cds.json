@@ -1484,18 +1484,13 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The Line Dance Way (1-CD/1-DVD) (r 60048-0) (DVD)",
+		"albumTitle": "The Line Dance Way (1-CD/1-DVD) (r 60048-0)",
 		"artist": "Benny Ray",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12602028",
-		"price": "15,00 kr.",
+		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "8b58be06-12d5-4e7d-baef-8be0c0df1fa6",
-			"albumTitle": "Dreaming in Subtitles",
-			"artist": "Ajax Ray O'Vaque",
-			"type": "Album"
-		}
+		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Jukebox (986 651-7)",
@@ -2147,34 +2142,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Black Country Communion (1)",
-		"artist": "Black Country Communion",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608084",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "9d2123ff-2205-4d7b-8fb7-df1c6582e98e",
-			"albumTitle": "[untitled]",
-			"artist": "Bass Communion",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Black Country Communion, Volume 2",
-		"artist": "Black Country Communion",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608085",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "9d2123ff-2205-4d7b-8fb7-df1c6582e98e",
-			"albumTitle": "[untitled]",
-			"artist": "Bass Communion",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Frean 'n' Roll Into The Fog, The Black Crowes, All Join Hands, The Fillmore, San Francisco (2-CD)",
@@ -2938,38 +2905,6 @@
 		}
 	},
 	{
-		"albumTitle": "Funtex",
-		"artist": "Baal",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612165",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Karaoke",
-		"artist": "Baal",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612166",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "0834a306-ac64-3275-b31c-0152f9295304",
-			"albumTitle": "Karaoke",
-			"artist": "Baal",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Skygger & Magi  Syregrønne Evergreens, Volume 2",
-		"artist": "C.V. Jørgensen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610065",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The Opposite From Within",
 		"artist": "Caliban",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406061",
@@ -3040,15 +2975,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12412291",
 		"price": "5,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "First Band On The Moon",
-		"artist": "Cardigans",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612169",
-		"price": "10,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -3877,20 +3803,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Ude På Et Sidespor (NY i folie)",
-		"artist": "Count Knudsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605118",
-		"price": "10,00 kr.",
-		"quality": "K-1",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "4264ebc4-b950-41ff-8ccf-dc6122646861",
-			"albumTitle": "At the Royal Roost 1948",
-			"artist": "The Count Basie Orchestra",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Girls Night Out",
 		"artist": "Cowgirls",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501083",
@@ -4703,34 +4615,6 @@
 		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Gone To Texas",
-		"artist": "Dicte",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612277",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "dea23c74-1439-3347-a84a-872c94bd5408",
-			"albumTitle": "Gone to Texas",
-			"artist": "Dicte",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Sugarbones",
-		"artist": "Dicte",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612278",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "3b0c3d33-6f97-3346-aa5e-a1e4ccfc2995",
-			"albumTitle": "Dicte & The Sugarbones",
-			"artist": "Dicte, The Sugarbones",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Life For Rent",
@@ -7700,15 +7584,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Songs From Cinema Café",
-		"artist": "Her Personal Pain",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411073",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "A Kind Of Hush (16252cd)",
 		"artist": "Herman's Hermits",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12601275",
@@ -8687,20 +8562,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Axis: Bold As Love",
-		"artist": "Jimi Hendrix Experience",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605277",
-		"price": "20,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "d0b1e21e-cef6-4575-8d92-1afea1894ca3",
-			"albumTitle": "Axis: Bold as Love",
-			"artist": "The Jimi Hendrix Experience",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Jazznocracy",
@@ -13081,20 +12942,6 @@
 		}
 	},
 	{
-		"albumTitle": "She's The Boss",
-		"artist": "Mick Jagger",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512420",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "32711ba2-cd5a-3132-ad87-594c390c1c18",
-			"albumTitle": "She’s the Boss",
-			"artist": "Mick Jagger",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Wandering Spirit",
 		"artist": "Mick Jagger",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501582",
@@ -13963,24 +13810,6 @@
 		"artist": "Nina Forsberg",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501602",
 		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Nina Hagen Band (83136)",
-		"artist": "Nina Hagen Band",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612689",
-		"price": "20,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Unbehagen",
-		"artist": "Nina Hagen Band",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612690",
-		"price": "20,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -14940,15 +14769,6 @@
 		"artist": "Pilgrimz",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12407294",
 		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Wall (2-CD-box) (c2k 68519)",
-		"artist": "Pink Floyd",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612733",
-		"price": "35,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -16842,15 +16662,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612828",
 		"price": "5,00 kr.",
 		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "De Bedste Af De Bedste, Volume 2 (vir 8503322)",
-		"artist": "Sanne Salomonsen",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612829",
-		"price": "10,00 kr.",
-		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -19700,15 +19511,6 @@
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501720",
 		"price": "10,00 kr.",
 		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Årene Går  De Største Af De Første (74321535622)",
-		"artist": "Thomas Helmig",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612921",
-		"price": "5,00 kr.",
-		"quality": "K-4",
 		"type": "Album",
 		"musicbrainz": {}
 	},
