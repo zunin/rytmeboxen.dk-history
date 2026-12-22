@@ -197,15 +197,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Jagged Little Pill",
-		"artist": "Alanis Morissette",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12502008",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Supposed Former Infatuation Junkie",
 		"artist": "Alanis Morissette",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610008",
@@ -2236,20 +2227,6 @@
 			"releaseGroupId": "85ace0ff-b5e0-3643-9eac-c5c6e6043ed6",
 			"albumTitle": "Hittills",
 			"artist": "Bo Kaspers orkester",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Highway 61 Revisited",
-		"artist": "Bob Dylan",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612140",
-		"price": "25,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "43eae87f-b27b-4266-b9ed-390ac2bac1ed",
-			"albumTitle": "Highway 61 Revisited",
-			"artist": "Bob Dylan",
 			"type": "Album"
 		}
 	},
@@ -11714,20 +11691,6 @@
 		}
 	},
 	{
-		"albumTitle": "Transformer",
-		"artist": "Lou Reed",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610267",
-		"price": "20,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "6c8345df-f822-33af-b64a-eff2e46941b9",
-			"albumTitle": "Transformer",
-			"artist": "Lou Reed",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Transformer (digipack)",
 		"artist": "Lou Reed",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612576",
@@ -12620,20 +12583,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "And The Glass Handed Kites",
-		"artist": "Mew",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608423",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "0f025d54-ab97-3e83-8360-efa6999f6e7a",
-			"albumTitle": "And the Glass Handed Kites",
-			"artist": "Mew",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Greatest Hits 1985-1995 (481002 2)",
@@ -14325,15 +14274,6 @@
 		}
 	},
 	{
-		"albumTitle": "Horses",
-		"artist": "Patti Smith",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612708",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Radio Ethiopia",
 		"artist": "Patti Smith Group",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612710",
@@ -15369,20 +15309,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "New Adventures In Hi-Fi",
-		"artist": "R.E.M.",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610372",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "6d4f73cb-9c02-33c5-ba06-c927a9b963ad",
-			"albumTitle": "New Adventures in Hi‐Fi",
-			"artist": "R.E.M.",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Ducks And Drakes",
@@ -17428,20 +17354,6 @@
 		}
 	},
 	{
-		"albumTitle": "Bridge over Troubled Water",
-		"artist": "Simon & Garfunkel",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610464",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "c39f7f80-d42f-3669-9653-230f8e922083",
-			"albumTitle": "Bridge Over Troubled Water",
-			"artist": "Simon & Garfunkel",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "The Essential (2-CD) (88697751022)",
 		"artist": "Simon & Garfunkel",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607392",
@@ -18809,20 +18721,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Solitude Standing",
-		"artist": "Suzanne Vega",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612895",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b53a036b-06c6-3d94-82a3-092598b44675",
-			"albumTitle": "Solitude Standing",
-			"artist": "Suzanne Vega",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "What Goes Around, Greatest & Latest (24223-2)",
 		"artist": "Suzi Quatro",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610493",
@@ -20039,29 +19937,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The Invisible Band",
-		"artist": "Travis",
-		"origin": "http://rytmeboxen.dk/privat-salg-Tilbuds-CDer.htm#32404119",
-		"price": "2,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Man Who",
-		"artist": "Travis",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605452",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "d96bd9ec-329a-3740-9eb5-e65257445afa",
-			"albumTitle": "The Man Who",
-			"artist": "Travis",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "The Very Best Of (r2 74817)",
 		"artist": "Travis Tritt",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610535",
@@ -20437,15 +20312,6 @@
 		}
 	},
 	{
-		"albumTitle": "The Unforgettable Fire",
-		"artist": "U2",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612963",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Zooropa",
 		"artist": "U2",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612964",
@@ -20744,20 +20610,6 @@
 			"releaseGroupId": "0dee8f91-e4a6-3891-9ec3-b014b403e65c",
 			"albumTitle": "Contraband",
 			"artist": "Velvet Revolver",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Do.",
-		"artist": "Velvet Underground & Nico",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607487",
-		"price": "20,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "82708c72-e73c-3b6c-9be5-3db35b945881",
-			"albumTitle": "In Europe: Do or Die, Diary 1982",
-			"artist": "Nico",
 			"type": "Album"
 		}
 	},
