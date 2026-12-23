@@ -3548,20 +3548,6 @@
 		}
 	},
 	{
-		"albumTitle": "Miss You Nights",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610074",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "f2df83cc-8fae-411d-95f5-2d7b0a49092b",
-			"albumTitle": "Miss You Nights",
-			"artist": "Cliff Richard",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "My Danish Collection (50999 2538542)",
 		"artist": "Cliff Richard",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503078",
@@ -3571,66 +3557,11 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "My Danish Collection (50999 2538542)",
+		"albumTitle": "My Danish Collection (50999 2538542) (skrevet på cd)",
 		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503078",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12508061",
 		"price": "10,00 kr.",
 		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Real  As I Wanna Be (4974062)",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610075",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "The Album",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610078",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "81159d4a-60dd-3e72-84c5-9ed5005f4cd9",
-			"albumTitle": "The Album",
-			"artist": "Cliff Richard",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "The Danish Collection (2-CD) (7 88114 2)",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610079",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Together",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610081",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "f4325a47-63c3-3a6b-b7c5-28863f42cb01",
-			"albumTitle": "Together With Cliff Richard",
-			"artist": "Cliff Richard",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Wanted",
-		"artist": "Cliff Richard",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610082",
-		"price": "15,00 kr.",
-		"quality": "K-2",
 		"type": "Album",
 		"musicbrainz": {}
 	},
