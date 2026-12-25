@@ -2956,20 +2956,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Gran Turismo",
-		"artist": "Cardigans",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610066",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "80f8c2b9-c92a-32bf-a267-6119bc80f513",
-			"albumTitle": "Gran Turismo",
-			"artist": "The Cardigans",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Blue Suede Shoes (22525cd)",
 		"artist": "Carl Perkins",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603082",
@@ -4114,20 +4100,6 @@
 		}
 	},
 	{
-		"albumTitle": "1. Outside",
-		"artist": "David Bowie",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612226",
-		"price": "25,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "f05647bf-86a7-3e6e-872a-20eb465be0a5",
-			"albumTitle": "1.Outside: The Nathan Adler Diaries: A Hyper Cycle",
-			"artist": "David Bowie",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Essentials (7559-61961-2)",
 		"artist": "David Gates & Bread",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612246",
@@ -4158,29 +4130,6 @@
 			"artist": "David Gray",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Life In Slow Motion",
-		"artist": "David Gray",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612249",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "818ac4b2-5cc1-361c-9600-7844ba0ad6d2",
-			"albumTitle": "Life in Slow Motion",
-			"artist": "David Gray",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "White Ladder",
-		"artist": "David Gray",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612250",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Dance All Night (16197cd)",
@@ -4427,20 +4376,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Helbredelsen",
-		"artist": "Det Brune Punktum",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607056",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "c6b71db5-a8a0-35cc-943e-ed86ff2078fd",
-			"albumTitle": "Helbredelsen",
-			"artist": "Det Brune Punktum",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Mor  Skyld Med Skyld På",
@@ -8845,10 +8780,10 @@
 		}
 	},
 	{
-		"albumTitle": "The Blue Ridge Rangers Rides Again (digipack)",
+		"albumTitle": "The Blue Ridge Rangers Rides Again (cover har lille skade) (digipack)",
 		"artist": "John Fogerty",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605292",
-		"price": "20,00 kr.",
+		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -9947,9 +9882,9 @@
 		}
 	},
 	{
-		"albumTitle": "Hit Med Heick",
+		"albumTitle": "Hit Med Heick (signeret)",
 		"artist": "Keld & Hilda",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12411095",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605320",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -10993,15 +10928,6 @@
 		"albumTitle": "5",
 		"artist": "Lenny Kravitz",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12406374",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Are You Gonna Go My Way",
-		"artist": "Lenny Kravitz",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612542",
 		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
@@ -13764,20 +13690,6 @@
 		"musicbrainz": {
 			"releaseGroupId": "aea3ea51-121e-30a6-adc2-c63e659603ac",
 			"albumTitle": "Be Here Now",
-			"artist": "Oasis",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Standing on the Shoulder of Giants",
-		"artist": "Oasis",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610328",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "4ad23d4c-520e-39a3-8d7e-e4d396d24bfe",
-			"albumTitle": "Standing on the Shoulder of Giants",
 			"artist": "Oasis",
 			"type": "Album"
 		}
@@ -16898,6 +16810,15 @@
 		"musicbrainz": {}
 	},
 	{
+		"albumTitle": "Romeo-Serenader  De 36 Største Hits (2-CD) (5218122)",
+		"artist": "Sebastian",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603463",
+		"price": "25,00 kr.",
+		"quality": "K-3",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
 		"albumTitle": "Tusind Og En Nat",
 		"artist": "Sebastian",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603464",
@@ -19950,20 +19871,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Tue West (1)",
-		"artist": "Tue West",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12605454",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "b9d08892-1a59-45ca-9e71-6bb571e8f40b",
-			"albumTitle": "Untitled",
-			"artist": "Hedy West",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Relief Through Release",
 		"artist": "Tura Satana",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12409445",
@@ -21315,46 +21222,10 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Absolute Music, Volume 5",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22608005",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Absolute Music, Volume 6",
 		"artist": "Opsamling",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22607011",
 		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Absolute Music, Volume 6",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22607011",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Absolute Music, Volume 7",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22407019",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Absolute Music, Volume 10",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22509002",
-		"price": "15,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -21363,24 +21234,6 @@
 		"albumTitle": "Absolute Music, Volume 13",
 		"artist": "Opsamling",
 		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22407028",
-		"price": "5,00 kr.",
-		"quality": "K-4",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Absolute Music, Volume 15",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22610029",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Absolute Music, Volume 24",
-		"artist": "Opsamling",
-		"origin": "http://rytmeboxen.dk/privat-salg-2.htm#22610030",
 		"price": "5,00 kr.",
 		"quality": "K-4",
 		"type": "Album",
