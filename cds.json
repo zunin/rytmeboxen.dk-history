@@ -12725,20 +12725,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Goddess In The Doorway",
-		"artist": "Mick Jagger",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607203",
-		"price": "15,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "618d0c7e-04df-3c9a-8ace-3e72dd3b6ca3",
-			"albumTitle": "Goddess in the Doorway",
-			"artist": "Mick Jagger",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "Wandering Spirit",
 		"artist": "Mick Jagger",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12501582",
@@ -14058,10 +14044,10 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Crazy (not2cd432)",
+		"albumTitle": "Crazy (2-CD) (not2cd432)",
 		"artist": "Patsy Cline",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607256",
-		"price": "5,00 kr.",
+		"price": "10,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -14195,20 +14181,6 @@
 		"artist": "Paul McCartney",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612715",
 		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "a810db2a-b3ad-4bda-ae5e-8135cb68ed31",
-			"albumTitle": "Entitled to Carry My Own Weight",
-			"artist": "Wings of an Angel",
-			"type": "Album"
-		}
-	},
-	{
-		"albumTitle": "Tripping The Live Fantastic (2-CD-box) (7 94778 2)",
-		"artist": "Paul McCartney",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607260",
-		"price": "25,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {
@@ -18910,15 +18882,6 @@
 			"artist": "Take That",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Stop Making Sense (522 4532)",
-		"artist": "Talking Heads",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607432",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "22",
