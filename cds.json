@@ -1039,15 +1039,6 @@
 		}
 	},
 	{
-		"albumTitle": "Baby Animals (pd 90580)",
-		"artist": "Baby Animals",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608043",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The Boy With The X-Ray Eyes",
 		"artist": "Babylon Zoo",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12410064",
@@ -2135,7 +2126,7 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Frean 'n' Roll Into The Fog, The Black Crowes, All Join Hands, The Fillmore, San Francisco (2-CD)",
+		"albumTitle": "Freak 'n' Roll Into The Fog: The Black Crowes All Join Hands, The Fillmore, San Francisco  Live (2-CD)",
 		"artist": "Black Crowes",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608086",
 		"price": "25,00 kr.",
@@ -2194,7 +2185,7 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Remis Album 01",
+		"albumTitle": "Remix Album 01",
 		"artist": "Blå Øjne",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608095",
 		"price": "10,00 kr.",
@@ -2767,15 +2758,6 @@
 		"artist": "Brødrene Olsen",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12603079",
 		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "15 / Black Butterfly (2 Album + Bonus DVD i box)",
-		"artist": "Buckcherry",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12512180",
-		"price": "40,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
@@ -6963,20 +6945,20 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "The First 40 Years (2-CD) (559 211-2)",
-		"artist": "Hank Marvin & The Shadows",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608244",
-		"price": "15,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "The First 40 Years (2-Cd) (559 211-2)",
 		"artist": "Hank Marvin & The Shadows",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610159",
 		"price": "10,00 kr.",
 		"quality": "K-4",
+		"type": "Album",
+		"musicbrainz": {}
+	},
+	{
+		"albumTitle": "The First 40 Years (2-CD) (559 211-2)",
+		"artist": "Hank Marvin & The Shadows",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608244",
+		"price": "15,00 kr.",
+		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
 	},
@@ -15819,15 +15801,6 @@
 		}
 	},
 	{
-		"albumTitle": "When We Were The New Boys (9362-46792-2)",
-		"artist": "Rod Stewart",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12503585",
-		"price": "20,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "It's America (d2-79132)",
 		"artist": "Rodney Atkins",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612799",
@@ -18310,9 +18283,9 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Where The Storm Meets The Ground (digipack)",
+		"albumTitle": "Where The Storm Meets The Ground",
 		"artist": "Storm",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608529",
+		"origin": "http://rytmeboxen.dk/privat-salg.htm#12508623",
 		"price": "5,00 kr.",
 		"quality": "K-3",
 		"type": "Album",
