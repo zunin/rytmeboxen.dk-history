@@ -4883,15 +4883,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Resurrection",
-		"artist": "East 17",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12408110",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Steam",
 		"artist": "East 17",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12410306",
@@ -4899,20 +4890,6 @@
 		"quality": "K-3",
 		"type": "Album",
 		"musicbrainz": {}
-	},
-	{
-		"albumTitle": "Walthamstow",
-		"artist": "East 17",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608194",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "47266d17-2a2a-347c-9859-770fec2871cb",
-			"albumTitle": "Walthamstow",
-			"artist": "East 17",
-			"type": "Album"
-		}
 	},
 	{
 		"albumTitle": "Gold  The Very Best Of (3-CD-box) (5 029365 651721)",
@@ -6871,15 +6848,6 @@
 			"artist": "Grand Avenue",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Do. (7243 864097 2 0) (digipack)",
-		"artist": "Grandes Éxitos de Juan Luis Guerra 4.40",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12608240",
-		"price": "5,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "21st Century Breakdown",
@@ -18774,15 +18742,6 @@
 		"musicbrainz": {}
 	},
 	{
-		"albumTitle": "Vuggeviser (2007)",
-		"artist": "Søs Fenger",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610499",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {}
-	},
-	{
 		"albumTitle": "Bridge Of Spies (cd srn8)",
 		"artist": "T'Pau",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610500",
@@ -19371,20 +19330,6 @@
 		}
 	},
 	{
-		"albumTitle": "Count To Ten",
-		"artist": "Tina Dickow",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12610517",
-		"price": "10,00 kr.",
-		"quality": "K-3",
-		"type": "Album",
-		"musicbrainz": {
-			"releaseGroupId": "fff9e50c-6fa8-4efb-bea9-7b17ab589a43",
-			"albumTitle": "Count to Ten",
-			"artist": "Tina Dickow",
-			"type": "Album"
-		}
-	},
-	{
 		"albumTitle": "In The Red",
 		"artist": "Tina Dickow",
 		"origin": "http://rytmeboxen.dk/privat-salg.htm#12607443",
@@ -19397,15 +19342,6 @@
 			"artist": "Tina Dickow",
 			"type": "Album"
 		}
-	},
-	{
-		"albumTitle": "Notes (digipack)",
-		"artist": "Tina Dickow",
-		"origin": "http://rytmeboxen.dk/privat-salg.htm#12612930",
-		"price": "10,00 kr.",
-		"quality": "K-2",
-		"type": "Album",
-		"musicbrainz": {}
 	},
 	{
 		"albumTitle": "Welcome Back Colour (2-CD) (digipack)",
